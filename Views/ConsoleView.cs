@@ -16,7 +16,10 @@ namespace Views
            {
                 Console.WriteLine("1-Ajouter un Departement");
                 Console.WriteLine("2-Liste des  Departements");
-                Console.WriteLine("3-Quitter");
+                Console.WriteLine("3-Ajouter un Employe");
+                Console.WriteLine("4-Liste Tous les  Employes ");
+                Console.WriteLine("5-Liste  les  Employes d'un departement ");
+                Console.WriteLine("6-Quitter");
                 Console.WriteLine("Faites votre choix");
               var choix =Console.ReadLine();
               switch (choix)
@@ -33,7 +36,7 @@ namespace Views
                     }
                   break;
 
-                 case "3":
+                 case "6":
                  return;
                  default:
                  Console.WriteLine("Veillez Faire un bon Choix");

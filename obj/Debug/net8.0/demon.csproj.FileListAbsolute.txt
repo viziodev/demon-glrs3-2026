@@ -16,3 +16,4 @@
 /Users/douvewane/Desktop/;m io0-[=]/2025-2026/ISM/L3-GLRS-CDSD/CoursCSharp/demon/bin/Debug/net8.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll
 /Users/douvewane/Desktop/;m io0-[=]/2025-2026/ISM/L3-GLRS-CDSD/CoursCSharp/demon/obj/Debug/net8.0/demon.csproj.AssemblyReference.cache
 /Users/douvewane/Desktop/;m io0-[=]/2025-2026/ISM/L3-GLRS-CDSD/CoursCSharp/demon/obj/Debug/net8.0/demon.csproj.Up2Date
+/Users/douvewane/Desktop/;m io0-[=]/2025-2026/ISM/L3-GLRS-CDSD/CoursCSharp/demon/obj/Debug/net8.0/demon.sourcelink.json
