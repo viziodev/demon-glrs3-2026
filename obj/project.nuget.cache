@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "tK1Lm6xp9SY=",
+  "success": true,
+  "projectFilePath": "/Users/douvewane/Desktop/;m io0-[=]/2025-2026/ISM/L3-GLRS-CDSD/CoursCSharp/demon/demon.csproj",
+  "expectedPackageFiles": [
+    "/Users/douvewane/.nuget/packages/microsoft.extensions.dependencyinjection/9.0.10/microsoft.extensions.dependencyinjection.9.0.10.nupkg.sha512",
+    "/Users/douvewane/.nuget/packages/microsoft.extensions.dependencyinjection.abstractions/9.0.10/microsoft.extensions.dependencyinjection.abstractions.9.0.10.nupkg.sha512"
+  ],
+  "logs": []
+}
